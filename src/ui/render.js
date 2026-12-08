@@ -99,7 +99,7 @@ const productPageMarkup = (content, language, categorySlug, productSlug) => {
   <section class="product-page section-pad">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="#products">${content.navigation.products}</a><span aria-hidden="true">/</span><a href="#/products/${category.slug}">${categoryTitle}</a></nav>
     <article class="product-sheet">
-      <div class="product-sheet-image">${productImage(product.image, name, category.blendPhotos && product.image ? "is-blended" : "")}</div>
+      <div class="product-sheet-image">${productImage(product.image, name, (category.blendPhotos || product.blendPhoto) && product.image ? "is-blended" : "")}</div>
       <div class="product-sheet-info">
         <p class="eyebrow">${categoryTitle}</p>
         <h1 class="section-title">${name}</h1>
@@ -112,7 +112,7 @@ const productPageMarkup = (content, language, categorySlug, productSlug) => {
             .map(
               (item) => `
             <a class="variant" href="#/products/${category.slug}/${item.slug}"${item === product ? ' aria-current="page"' : ""}>
-              <span class="variant-image">${productImage(item.image, "", category.blendPhotos && item.image ? "is-blended" : "")}</span>
+              <span class="variant-image">${productImage(item.image, "", (category.blendPhotos || item.blendPhoto) && item.image ? "is-blended" : "")}</span>
               <span class="variant-name">${localize(item.name, language)}</span>
             </a>`,
             )

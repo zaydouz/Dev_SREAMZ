@@ -21,6 +21,7 @@ export const stores = [
       "/images/store-roodepoort-interior.jpg",
       "/images/store-roodepoort-filling-taps.jpg",
       "/images/store-roodepoort-bottle-rinser.jpg",
+      "/images/store-roodepoort-bar.jpg",
     ],
   },
 ];

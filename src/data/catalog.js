@@ -135,16 +135,6 @@ export const categories = [
         composition: containerComposition("10 L"),
       },
       {
-        slug: "container-18-9l",
-        name: { fr: "Bidon 18,9 L", en: "Water container 18.9 L" },
-        image: "/images/refill-container-18-9l.png",
-        text: {
-          fr: "Bidon de 18,9 L, compatible avec nos distributeurs.",
-          en: "18.9 L container, compatible with our dispensers.",
-        },
-        composition: containerComposition("18,9 L"),
-      },
-      {
         slug: "container-20l",
         name: { fr: "Bidon 20 L", en: "Water container 20 L" },
         image: "/images/refill-container-blue-tap.png",
@@ -170,12 +160,24 @@ export const categories = [
           fr: "Bidon carré 25 L avec robinet",
           en: "Container 25 L square with tap",
         },
-        image: "/images/25l-refill.png",
+        image: "/images/refill-container-25l-square.webp",
+        // Photo non detouree (fond blanc) : fondue dans la case comme la filtration.
+        blendPhoto: true,
         text: {
           fr: "Bidon carré de 25 L, livré avec robinet.",
           en: "25 L square container, supplied with a tap.",
         },
         composition: containerComposition("25 L"),
+      },
+      {
+        slug: "container-18-9l",
+        name: { fr: "Bidon 18,9 L", en: "Water container 18.9 L" },
+        image: "/images/refill-container-18-9l.png",
+        text: {
+          fr: "Bidon de 18,9 L, compatible avec nos distributeurs.",
+          en: "18.9 L container, compatible with our dispensers.",
+        },
+        composition: containerComposition("18,9 L"),
       },
     ],
   },

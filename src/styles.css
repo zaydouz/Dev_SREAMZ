@@ -1013,7 +1013,9 @@ html:has(.composition-dialog[open]) {
   width: 100%;
 }
 
-.gallery-grid img:first-child {
+.gallery-grid img:first-child,
+/* Photo seule sur sa ligne (nombre pair de photos) : pleine largeur. */
+.gallery-grid img:last-child:nth-child(even) {
   grid-column: 1 / -1;
 }
 
