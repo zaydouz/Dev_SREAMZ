@@ -170,16 +170,16 @@ const aboutMarkup = (content) => `
 const PROCESS_ICONS = [
   // Pre-chloration : pipette de dosage
   '<path d="M14 3l7 7M16 5l-9 9-2 5 5-2 9-9"/><path d="M5 21h0"/>',
-  // Filtration : filtres
-  '<path d="M6 3h12M7 3v4l3 3v11h4V10l3-3V3"/><path d="M10 14h4"/>',
-  // Adoucissement : goutte et couches
-  '<path d="M12 3s5 5.5 5 9.5a5 5 0 0 1-10 0C7 8.5 12 3 12 3Z"/><path d="M4 21h16M6 18h12"/>',
+  // Filtration sur verre : cuve de filtration
+  '<path d="M8 3h8M7 6a5 3 0 0 1 10 0v13a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2Z"/><path d="M9.5 12.5h.01M12 14.5h.01M14.5 12.5h.01M10.5 17h.01M13.5 17h.01"/>',
   // Osmose inverse : membrane
   '<path d="M12 3v18"/><path d="M3 8c2 0 3-2 5-2M3 12h7M3 16c2 0 3 2 5 2"/><path d="M14 12h7m-3-3 3 3-3 3"/>',
+  // Ozonation : bulles
+  '<circle cx="9" cy="14" r="4"/><circle cx="16" cy="8" r="3"/><circle cx="17.5" cy="16.5" r="2"/>',
+  // Bloc carbone et filtre a sediments : filtres
+  '<path d="M6 3h12M7 3v4l3 3v11h4V10l3-3V3"/><path d="M10 14h4"/>',
   // Desinfection UV : soleil
   '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
-  // Equilibrage : balance
-  '<path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 6a3 3 0 0 0 6 0L5 7ZM19 7l-3 6a3 3 0 0 0 6 0l-3-6Z"/>',
   // Stockage et controle : bouclier valide
   '<path d="M12 3 5 6v5c0 4.5 3 8.5 7 10 4-1.5 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/>',
 ];

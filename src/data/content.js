@@ -114,8 +114,7 @@ export const translations = {
         "Nous croyons en l’importance de redonner aux communautés que nous servons. Nos pratiques durables reflètent notre engagement à préserver la ressource la plus précieuse de notre planète : l’eau.",
       ],
     ],
-    // Etapes simplifiees du processus de traitement fourni par le client
-    // (13 operations regroupees en 7 etapes).
+    // Etapes du processus de purification, texte fourni par le client.
     process: {
       title: "Notre processus de purification",
       description:
@@ -126,24 +125,24 @@ export const translations = {
           "Un dosage précis de chlore désinfecte l’eau brute dès son arrivée.",
         ],
         [
-          "Filtration",
-          "Des filtres multimédia, à sable vert et à charbon actif retirent les sédiments, le fer et le chlore.",
-        ],
-        [
-          "Adoucissement",
-          "Un adoucisseur retire le calcaire, puis la déchloration et un anti-tartre protègent la membrane d’osmose.",
+          "Filtration sur verre",
+          "Dans la cuve de filtration, l’eau entrante traverse un média filtrant en verre.",
         ],
         [
           "Osmose inverse",
-          "Une membrane très fine retient les sels et minéraux dissous : seule l’eau pure la traverse.",
+          "L’unité d’osmose inverse utilise des membranes pour séparer l’eau de nombreuses substances dissoutes.",
+        ],
+        [
+          "Ozonation",
+          "Un équipement d’ozonation introduit de l’ozone dans l’eau comme étape de traitement.",
+        ],
+        [
+          "Bloc carbone et filtre à sédiments",
+          "L’eau traverse un filtre à bloc de carbone et un filtre à sédiments, pour les étapes de filtration qui suivent l’osmose inverse et l’ozonation.",
         ],
         [
           "Désinfection UV",
-          "Les rayons ultraviolets neutralisent les bactéries et les virus.",
-        ],
-        [
-          "Équilibrage",
-          "L’ajustement du pH, le filtre à calcite et une légère post-chloration équilibrent et protègent l’eau.",
+          "L’unité UV expose l’eau aux rayons ultraviolets pour la désinfecter.",
         ],
         [
           "Stockage & contrôle",
@@ -319,24 +318,24 @@ export const translations = {
           "A precise chlorine dose disinfects the raw water as soon as it arrives.",
         ],
         [
-          "Filtration",
-          "Multimedia, green sand and activated carbon filters remove sediment, iron and chlorine.",
-        ],
-        [
-          "Softening",
-          "A softener removes hardness, then de-chlorination and an antiscalant protect the reverse osmosis membrane.",
+          "Glass media filtration",
+          "In the filter vessel, incoming water passes through glass media.",
         ],
         [
           "Reverse osmosis",
-          "An ultra-fine membrane holds back dissolved salts and minerals: only pure water passes through.",
+          "The RO plant uses membranes to separate water from many dissolved substances.",
+        ],
+        [
+          "Ozonation",
+          "Ozonation equipment introduces ozone into the water as a treatment step.",
+        ],
+        [
+          "Carbon block & sediment filters",
+          "Water passes through a carbon block filter and a sediment filter for the filtration stages that follow RO and ozonation.",
         ],
         [
           "UV disinfection",
-          "Ultraviolet light neutralises bacteria and viruses.",
-        ],
-        [
-          "Balancing",
-          "pH adjustment, a calcite filter and light post-chlorination balance and protect the water.",
+          "The UV unit exposes the water to ultraviolet light for disinfection.",
         ],
         [
           "Storage & testing",
