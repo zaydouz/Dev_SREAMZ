@@ -299,6 +299,7 @@ const footerMarkup = (content) => `
 // Formulaire de contact, dans une fenetre ouverte par le lien "Contact" du menu et
 // le bouton de la section Contact. L'envoi passe par Web3Forms, qui transmet le
 // message par e-mail a info@swsnrg.co.za (cle dans VITE_WEB3FORMS_ACCESS_KEY).
+// Sans cle, le formulaire ouvre la messagerie du visiteur (mailto) a la place.
 const WEB3FORMS_ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY ?? "";
 
 const contactDialogMarkup = (content) => {
@@ -360,11 +361,25 @@ function setupContactForm(root, content) {
     event.preventDefault();
     const data = Object.fromEntries(new FormData(form));
     if (data.botcheck) return;
+    const subject = `${labels.emailSubject} – ${data.first_name} ${data.last_name}`;
+    const fields = [
+      [labels.firstName, data.first_name],
+      [labels.lastName, data.last_name],
+      [labels.company, data.company || "—"],
+      [labels.role, data.job_title || "—"],
+      [labels.email, data.email],
+    ];
+    // Sans cle Web3Forms : la messagerie du visiteur s'ouvre avec l'e-mail pre-rempli.
+    if (!WEB3FORMS_ACCESS_KEY) {
+      const body = `${fields.map(([label, value]) => `${label} : ${value}`).join("\r\n")}\r\n\r\n${data.message}`;
+      window.location.href = `mailto:${content.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      showStatus(labels.mailtoOpened, false);
+      return;
+    }
     submit.disabled = true;
     submit.textContent = labels.sending;
     status.hidden = true;
     try {
-      if (!WEB3FORMS_ACCESS_KEY) throw new Error("Cle Web3Forms manquante");
       const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: {
@@ -373,14 +388,11 @@ function setupContactForm(root, content) {
         },
         body: JSON.stringify({
           access_key: WEB3FORMS_ACCESS_KEY,
-          subject: `${labels.emailSubject} – ${data.first_name} ${data.last_name}`,
+          subject,
           from_name: "Site STREAMZ",
           // "email" sert d'adresse de reponse : "Repondre" ecrit directement au visiteur.
           email: data.email,
-          [labels.firstName]: data.first_name,
-          [labels.lastName]: data.last_name,
-          [labels.company]: data.company || "—",
-          [labels.role]: data.job_title || "—",
+          ...Object.fromEntries(fields.slice(0, 4)),
           [labels.message]: data.message,
         }),
       });

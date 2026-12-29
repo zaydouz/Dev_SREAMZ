@@ -217,6 +217,8 @@ export const translations = {
         detailsTitle: "Coordonnées",
         locationTitle: "Adresse",
         emailSubject: "Nouveau message depuis le site STREAMZ",
+        mailtoOpened:
+          "Votre messagerie s’ouvre avec votre message prêt à partir : il ne vous reste qu’à cliquer sur Envoyer. Si rien ne s’ouvre, écrivez-nous à info@swsnrg.co.za.",
       },
     },
     footer: {
@@ -410,6 +412,8 @@ export const translations = {
         detailsTitle: "Contact details",
         locationTitle: "Location",
         emailSubject: "New message from the STREAMZ website",
+        mailtoOpened:
+          "Your email app is opening with your message ready to go: just click Send. If nothing opens, email us at info@swsnrg.co.za.",
       },
     },
     footer: {
