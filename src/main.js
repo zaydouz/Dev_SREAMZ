@@ -2,19 +2,10 @@ import "./styles.css";
 import { translations } from "./data/content";
 import { renderApp } from "./ui/render";
 
-const LANGUAGE_STORAGE_KEY = "streamz-language";
 const root = document.querySelector("#app");
-let language = getInitialLanguage();
+// Le site s'ouvre toujours en anglais ; le choix FR ne vaut que pour la visite en cours.
+let language = "en";
 let renderedPage = null;
-
-function getInitialLanguage() {
-  try {
-    const savedLanguage = window.localStorage.getItem(LANGUAGE_STORAGE_KEY);
-    return savedLanguage in translations ? savedLanguage : "fr";
-  } catch {
-    return "fr";
-  }
-}
 
 // Fiches produit : #/products/<gamme>[/<produit>].
 // Tout le reste est l'accueil, et #<section> fait defiler jusqu'a cette section.
@@ -30,11 +21,6 @@ function render(route) {
   renderedPage = route.page;
   root.querySelector(".language-switch").addEventListener("click", () => {
     language = language === "fr" ? "en" : "fr";
-    try {
-      window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language);
-    } catch {
-      // La langue reste valable pour la session meme sans stockage.
-    }
     render(parseRoute(window.location.hash));
   });
 }
