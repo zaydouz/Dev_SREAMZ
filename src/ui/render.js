@@ -6,7 +6,7 @@ import { stores, mapsUrl, mapsEmbedUrl } from "../data/stores";
 
 const PLACEHOLDER_IMAGE = "/favicon.svg";
 
-// Lien d'appel : uniquement le "+" et les chiffres (ex. tel:+27781231829).
+// Lien d'appel : uniquement le "+" et les chiffres (ex. tel:+27648287991).
 const telHref = (phone) => `tel:${phone.replace(/[^\d+]/g, "")}`;
 
 // Les textes du catalogue sont soit une chaine, soit un objet { fr, en }.
@@ -439,7 +439,7 @@ export function renderApp(root, content, language, route) {
   );
 
   document.documentElement.lang = language;
-  document.title = `STREAMZ | ${content.documentTitle}`;
+  document.title = `STREAMZ Water | ${content.documentTitle}`;
 
   const menuToggle = root.querySelector(".menu-toggle");
   const navigationElement = root.querySelector("#main-navigation");

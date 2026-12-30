@@ -19,7 +19,7 @@ export const services = [
 ];
 
 const shared = {
-  contact: { email: "info@swsnrg.co.za", phone: "+27 (78) 123 1829" },
+  contact: { email: "info@swsnrg.co.za", phone: "+27 64 828 7991" },
   company: {
     name: "STREAMZ",
     registration: "2023 / 642357 / 07",
@@ -32,7 +32,7 @@ export const translations = {
     ...shared,
     languageName: "English",
     country: "Afrique du Sud",
-    documentTitle: "Votre source fiable pour une eau pure et rafraîchissante",
+    documentTitle: "Recharge d’eau et eau purifiée à Roodepoort",
     navigation: {
       products: "Nos produits",
       water: "Notre eau",
@@ -232,7 +232,7 @@ export const translations = {
     ...shared,
     languageName: "Français",
     country: "South Africa",
-    documentTitle: "Your Trusted Source for Pure, Refreshing Water",
+    documentTitle: "Water Refill & Purified Water in Roodepoort",
     navigation: {
       products: "Our products",
       water: "Our water",
